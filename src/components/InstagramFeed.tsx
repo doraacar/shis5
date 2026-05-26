@@ -30,7 +30,7 @@ const InstagramCTA: React.FC = () => {
           href="https://www.instagram.com/mystudiotr"
           target="_blank"
           rel="noopener noreferrer"
-          className="inline-flex items-center gap-3 px-8 py-4 bg-[#242426] text-offwhite font-sans text-xs uppercase tracking-luxury font-medium hover:bg-[#323235] transition-all duration-300 shadow-sm hover:shadow-md group"
+          className="inline-flex items-center gap-3 px-8 py-4 bg-[#242426] text-offwhite font-sans text-xs normalcase tracking-luxury font-medium hover:bg-[#323235] transition-all duration-300 shadow-sm hover:shadow-md group"
         >
           <span>@mystudiotr Hesabını Takip Et</span>
           <Instagram size={14} className="opacity-60 group-hover:opacity-100 transition-opacity" />
