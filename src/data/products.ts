@@ -19,7 +19,7 @@ export interface Product {
 }
 
 const STORE_URL =
-  'https://www.trendyol.com/magaza/shiseido-studio-m-929108?channelId=1&sst=0&sk=1';
+  'https://www.trendyol.com/magaza/shiseido-studio-m-929108?channelId=1&sst=0&sk=1&ads20260724';
 
 export const products: Product[] = [
   // TSUBAKI SERIES (8 products)
